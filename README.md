@@ -1,4 +1,4 @@
-# Template Array List
+# Iterative and Recursive Sorting Algorithms
 
 C++ implementation of a fixed-size, template-based array list capable of storing elements of any type. Includes iterative and recursive sorting algorithms.
 
